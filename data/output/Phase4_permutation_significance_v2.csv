@@ -1,0 +1,6 @@
+﻿construct,phase2_mean,phase3_mean,diff_p3_minus_p2,cohens_d,p_perm,n_phase2,n_phase3,sig
+Sentiment (VADER compound),0.5118,0.5986,0.0869,0.169,0.6729,15,12,
+Intra-turn sentiment volatility,0.6413,0.6807,0.0394,0.087,0.8286,15,12,
+Conditionality density (/100 words),2.92,4.1267,1.2067,0.648,0.1023,15,12,
+Mandate drift (similarity to CEO mandate),0.4876,0.3806,-0.107,-2.1,0.0001,12,12,**
+Turn length -- CONTROL variable,96.8667,93.3333,-3.5333,-0.678,0.0806,15,12,

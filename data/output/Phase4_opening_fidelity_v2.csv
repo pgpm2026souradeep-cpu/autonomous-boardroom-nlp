@@ -1,0 +1,25 @@
+﻿debate,round,speaker_role,similarity_to_opening_directive
+Phase2_TopManagement,1,CMO,0.631
+Phase2_TopManagement,1,CFO,0.5354
+Phase2_TopManagement,1,COO,0.5728
+Phase2_TopManagement,1,CTO,0.5346
+Phase2_TopManagement,2,CMO,0.4085
+Phase2_TopManagement,2,CFO,0.4527
+Phase2_TopManagement,2,COO,0.4946
+Phase2_TopManagement,2,CTO,0.4048
+Phase2_TopManagement,3,CMO,0.5518
+Phase2_TopManagement,3,CFO,0.6443
+Phase2_TopManagement,3,COO,0.4766
+Phase2_TopManagement,3,CTO,0.5067
+Phase3_ProductHead,1,Regional Sales Manager,0.3914
+Phase3_ProductHead,1,Brand/Marketing Manager,0.4527
+Phase3_ProductHead,1,Supply Chain & Operations Manager,0.3815
+Phase3_ProductHead,1,Finance Business Partner,0.3396
+Phase3_ProductHead,2,Regional Sales Manager,0.3436
+Phase3_ProductHead,2,Brand/Marketing Manager,0.3453
+Phase3_ProductHead,2,Supply Chain & Operations Manager,0.3087
+Phase3_ProductHead,2,Finance Business Partner,0.432
+Phase3_ProductHead,3,Regional Sales Manager,0.3578
+Phase3_ProductHead,3,Brand/Marketing Manager,0.2275
+Phase3_ProductHead,3,Supply Chain & Operations Manager,0.3089
+Phase3_ProductHead,3,Finance Business Partner,0.3273
